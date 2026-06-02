@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSKO COMMUNITY - Officiel</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:radial-gradient(circle at top,#0a0a0a,#000);
+color:white;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+height:60px;
+background:#000;
+border-bottom:1px solid #ff003c33;
+display:flex;
+align-items:center;
+justify-content:center;
+z-index:1000;
+}
+
+.logo{
+position:absolute;
+left:20px;
+color:#ff003c;
+font-weight:bold;
+font-size:18px;
+}
+
+nav{
+display:flex;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{color:#ff003c}
+
+/* SECTIONS */
+section{
+display:none;
+padding:120px 20px 60px;
+max-width:1000px;
+margin:auto;
+}
+
+.active{display:block}
+
+/* HERO */
+.hero{
+text-align:center;
+padding-top:140px;
+}
+
+.hero h1{
+color:#ff003c;
+font-size:42px;
+text-shadow:0 0 20px rgba(255,0,60,0.8);
+}
+
+.btn{
+display:inline-block;
+padding:12px 18px;
+background:#ff003c;
+color:black;
+font-weight:bold;
+text-decoration:none;
+border-radius:10px;
+margin-top:15px;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* CARD */
+.card{
+background:rgba(255,255,255,0.03);
+border:1px solid #ff003c33;
+padding:20px;
+border-radius:15px;
+margin-bottom:20px;
+}
+
+/* INPUTS */
+input, textarea{
+width:100%;
+padding:10px;
+margin:8px 0;
+background:#111;
+border:1px solid #ff003c33;
+color:white;
+border-radius:8px;
+outline:none;
+}
+
+input:focus, textarea:focus{
+border-color:#ff003c;
+}
+
+h2{color:#ff003c}
+h3{color:#ff4d6d}
+
+/* COUNTER */
+.counter{
+margin-top:15px;
+color:#ff003c;
+font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+color:#777;
+border-top:1px solid #ff003c22;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">NSKO COMMUNITY</div>
+
+<nav>
+<a onclick="show('home')">Accueil</a>
+<a onclick="show('rules')">Règlement</a>
+<a onclick="show('apply')">Recrutement</a>
+</nav>
+</header>
+
+<!-- ACCUEIL -->
+<section id="home" class="active hero">
+
+<h1>NSKO COMMUNITY 🔴</h1>
+<p>Serveur Discord officiel</p>
+
+<div class="counter">
+👥 Membres : <span id="members">chargement...</span>
+</div>
+
+<a class="btn" href="https://discord.gg/FMfXcZC5GB" target="_blank">
+Rejoindre le Discord
+</a>
+
+</section>
+
+<!-- REGLEMENT COMPLET -->
+<section id="rules">
+
+<div class="card">
+
+<h2>📜 Règlement Officiel NSKO COMMUNITY</h2>
+
+<p><b>IMPORTANT :</b> En rejoignant NSKO Community, vous acceptez l’intégralité du règlement.</p>
+
+<hr>
+
+<h3>🤝 1. Respect & Comportement</h3>
+<p>
+Respect obligatoire entre tous les membres, staff et partenaires.<br>
+Aucune insulte, harcèlement ou toxicité.<br>
+Discrimination interdite (racisme, sexisme, homophobie, etc.).<br>
+Interdiction de divulguer des informations personnelles.
+</p>
+
+<h3>💬 2. Règles des Salons</h3>
+<p>
+Spam interdit.<br>
+Hors-sujet interdit.<br>
+Publicité interdite sans autorisation.<br>
+Contenus illégaux interdits.
+</p>
+
+<h3>🎙️ 3. Règlement Vocal</h3>
+<p>
+Respect obligatoire en vocal.<br>
+Cris et sons abusifs interdits.
+</p>
+
+<h3>🎫 4. Tickets & Support</h3>
+<p>
+Tickets uniquement pour aide ou signalement.<br>
+Politesse obligatoire.<br>
+Abus sanctionné.
+</p>
+
+<h3>🤝 5. Partenariats</h3>
+<p>
+Demandes uniquement dans les salons prévus.<br>
+Refus possible par le staff.<br>
+Aucun projet illégal accepté.
+</p>
+
+<h3>🛡️ 6. Staff & Administration</h3>
+<p>
+Le staff fait respecter le règlement.<br>
+Contestations via ticket uniquement.<br>
+Usurpation interdite.
+</p>
+
+<h3>⚖️ 7. Sanctions</h3>
+<p>
+Niveau 1 : rappel<br>
+Niveau 2 : avertissement<br>
+Niveau 3 : mute<br>
+Niveau 4 : exclusion<br>
+Niveau 5 : ban définitif
+</p>
+
+<h3>📜 8. Clause Finale</h3>
+<p>
+Le règlement peut être modifié à tout moment.<br>
+L’ignorance du règlement ne constitue pas une excuse.
+</p>
+
+</div>
+
+</section>
+
+<!-- RECRUTEMENT -->
+<section id="apply">
+
+<div class="card">
+
+<h2>🧠 Recrutement Staff NSKO</h2>
+
+<p>Remplis le formulaire pour postuler. Réponse par l’administration.</p>
+
+<form action="https://formspree.io/f/TON_ID_ICI" method="POST">
+
+<label>Pseudo Discord</label>
+<input name="pseudo" required>
+
+<label>Âge</label>
+<input name="age" required>
+
+<label>Motivation</label>
+<textarea name="motivation" rows="5" required></textarea>
+
+<label>Expérience</label>
+<textarea name="experience" rows="4"></textarea>
+
+<label>Temps disponible</label>
+<input name="temps">
+
+<button type="submit" class="btn">Envoyer la candidature</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 NSKO COMMUNITY
+</footer>
+
+<script>
+function show(id){
+document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+document.getElementById(id).classList.add("active");
+}
+
+/* COMPTEUR DISCORD */
+fetch("https://discord.com/api/v9/invites/FMfXcZC5GB?with_counts=true")
+.then(r=>r.json())
+.then(d=>{
+document.getElementById("members").innerText = d.approximate_member_count;
+})
+.catch(()=>{
+document.getElementById("members").innerText = "indisponible";
+});
+</script>
+
+</body>
+</html>
+<script>
+/* 🔴 NSKO CANDIDATURE DISCORD WEBHOOK */
+
+const WEBHOOK_URL = "https://discord.com/api/webhooks/1511362380834144297/nSRZtHS1QeYXHMUDjR7UW5N6wVOTE2rAx3b4x9lWZjL6Glaexf-GxWBMnVE-Cs_96exT"; // <-- à remplacer
+
+document.addEventListener("submit", function(e){
+
+const form = e.target;
+
+// On vérifie que c’est bien le formulaire de candidature
+if(!form.querySelector("textarea[name='motivation']")) return;
+
+e.preventDefault();
+
+// récupération des champs SANS toucher au HTML existant
+const pseudo = form.querySelector("input[name='pseudo']")?.value || "Non renseigné";
+const age = form.querySelector("input[name='age']")?.value || "Non renseigné";
+const motivation = form.querySelector("textarea[name='motivation']")?.value || "Non renseigné";
+const experience = form.querySelector("textarea[name='experience']")?.value || "Non renseigné";
+const temps = form.querySelector("input[name='temps']")?.value || "Non renseigné";
+
+const payload = {
+content: "🧠 **Nouvelle candidature NSKO STAFF**",
+embeds: [{
+title: "📩 Candidature reçue",
+color: 16711680,
+fields: [
+{ name: "👤 Pseudo Discord", value: pseudo },
+{ name: "🎂 Âge", value: age },
+{ name: "💬 Motivation", value: motivation },
+{ name: "🛠️ Expérience", value: experience },
+{ name: "⏱️ Temps disponible", value: temps }
+],
+footer: {
+text: "NSKO COMMUNITY • Système de candidature"
+}
+}]
+};
+
+// envoi vers Discord
+fetch(WEBHOOK_URL, {
+method: "POST",
+headers: {"Content-Type": "application/json"},
+body: JSON.stringify(payload)
+}).then(() => {
+alert("✅ Candidature envoyée !");
+form.reset();
+}).catch(() => {
+alert("❌ Erreur lors de l'envoi");
+});
+
+});
+</script>
